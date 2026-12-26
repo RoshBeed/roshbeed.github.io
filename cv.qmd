@@ -1,6 +1,6 @@
 ---
 title: "CV"
-subtitle: "Machine learning & AI solutions engineer — London, UK"
+subtitle: "Cloud Architect & DevOps Engineer | ML research infrastructure — London, UK"
 toc: true
 toc-depth: 2
 ---
@@ -11,21 +11,40 @@ toc-depth: 2
 
 ## Summary
 
-I help customers work out what's actually possible, and what's actually feasible,
-then build a small proof of concept that shows them it works. That's the part of
-the job I like most, and it's taken me somewhere new every few months for close to
-a decade.
+I'm a cloud architect and DevOps engineer with a software engineering background.
+I've spent my career designing, deploying and maintaining systems in commercial
+and public-sector environments, from multi-account cloud platforms and air-gapped
+Kubernetes to secure data pipelines and production incident resolution.
 
-The environments are usually the awkward kind. Kubernetes onto a submarine,
-air-gapped because there's no bandwidth underwater. A border control platform I
-supported from a secure room. Gene therapy pipelines demoed straight back to the
-customer that cut projected analysis costs by 80%. Lately it's machine learning: a
-multi-agent platform for drug discovery, and fine-tuning Google's MedGemma to
-generate radiology reports from breast scans it had never seen.
+Since 2025, I've deliberately deepened my understanding of machine learning,
+implementing models, training pipelines and evaluation methods from the
+fundamentals. My aim is to work alongside researchers and ML engineers: understand
+the experiment and the model architecture, translate those requirements into
+reproducible infrastructure, and make the resulting systems reliable, testable
+and efficient.
 
-I know these systems well enough to build the thing under pressure and explain it
-at any level, from the code up to the business case. SC cleared, 12 AWS
-certifications, London.
+I bring years of practical infrastructure experience to that work. I know how
+to take an idea from a discussion to a working proof of concept, think through
+the failure modes, and explain the engineering trade-offs to researchers,
+engineers and business stakeholders.
+
+Based in London. Previously held SC clearance. Earned 12 AWS certifications,
+alongside Google Cloud, Kubernetes and Terraform qualifications.
+
+## Core capabilities
+
+- **Cloud architecture and platform engineering:** AWS, Google Cloud,
+  multi-account landing zones, networking, IAM, Terraform, Kubernetes, Ansible,
+  CI/CD and secure deployment.
+- **Reliability and production engineering:** operational troubleshooting,
+  observability, cost optimisation, deployment automation, isolation and
+  repeatable environments.
+- **ML research and infrastructure:** GPU training environments, experiment
+  tracking, model checkpoints, retrieval, fine-tuning, RLHF, multimodal learning,
+  evaluation and agent orchestration. Hands-on project and residency experience.
+- **Software engineering and technical consulting:** Python, Java, TypeScript,
+  APIs, technical discovery, workshops, proofs of concept and communicating
+  trade-offs.
 
 ## Experience
 
@@ -33,20 +52,24 @@ certifications, London.
 
 *July 2025 – present*
 
-ML engineering and advisory for early-stage startups: multi-agent systems, LLM
-tooling, and MLOps.
+Independent ML engineering projects and ongoing technical study, including
+multi-agent systems, LLM applications, model architectures and reproducible
+experiments. I also write about ML fundamentals and organise a weekly study
+group focused on papers, mathematics and implementations.
 
 ### Machine Learning Engineer — BioX AI
 
 *July 2025 – December 2025 · London*
 
-- **Multi-agent drug discovery platform.** Deployed multi-agent workflows on Vertex
-  AI Agent Engine using Google ADK, with A2A for inter-agent communication.
-- **Agent tooling.** Built agents for literature review, patent drafting and
-  experiment planning; integrated MCP tools for real-time literature and patent
-  search.
-- **Vertex AI training.** Fine-tuned Google's MedGemma on DICOM breast scans to
-  generate radiology reports, evaluated against BI-RADS scores as ground truth.
+- **Multi-agent research prototype.** Built and deployed workflows on Vertex AI
+  Agent Engine using Google ADK, with A2A for inter-agent communication; tested
+  the wet-lab handoff with mocked responses.
+- **Agent tooling.** Built agents for literature review and experiment planning;
+  integrated MCP tools for literature and patent search. Replaced open-ended
+  agent routing with a deterministic workflow after observing loops and high
+  token consumption.
+- **Model fine-tuning.** Fine-tuned Google's MedGemma on breast imaging data
+  using BI-RADS labels.
 - **MLOps & infrastructure.** Provisioned reproducible GCP environments with
   Terraform, set up cost tracking, and monitored agent runs with Agent Engine
   tracing and logs.
@@ -59,6 +82,9 @@ Accepted into the ML Institute AI Residency — chosen from 800+ applicants for 
 fellowship fully funded by the UK government, focused on moving applied deep
 learning from research into production.
 
+- **Training infrastructure.** Designed ephemeral AWS Spot GPU workers with
+  Terraform and Docker Hub training images, Hugging Face checkpoints for recovery
+  and Weights & Biases for experiment tracking.
 - **RLHF with PPO.** End-to-end RLHF pipeline for summarisation: reward model
   training, PPO from scratch (token-level KL divergence, reward shaping, advantage
   estimation), and parameter-efficient fine-tuning with LoRA/adapters.
@@ -90,42 +116,53 @@ learning from research into production.
   VMware), connecting at hypervisor or VM level over WMI, SNMP or T-SQL depending on
   customer access constraints, with workload data encrypted locally before syncing
   to S3.
-- Analysed 30 days of collected workload data to produce rightsizing and licensing
-  migration recommendations, reducing TCO by 36%.
+- Analysed 30 days of collected workload data to produce rightsizing, licensing
+  and migration-cost recommendations.
 - Built cross-account AWS Security Hub aggregation with filtered critical alerts and
   Microsoft Teams integration.
+- Delivered a solution for zero-downtime Terraform and AWS provider version
+  upgrades.
+- Built a Python application using the OpenAI API to combine Well-Architected
+  Review findings with customer profiles and discovery notes, then used its
+  recommendations to write targeted remediation plans.
 
 ### Senior Consultant, Platform Engineer — Automation Logic
 
 *May 2021 – April 2022 · London*
 
-- Built a digital twin of an air-gapped environment in AWS with Terraform and CI/CD
-  in ~10 minutes, and developed an offline Kubernetes deployment solution with
-  Ansible + Nexus for air-gapped defence infrastructure.
-- Provided production support, on-site in a secure room, during deployment of a
-  4,000+ node Kubernetes platform (Europe's largest at the time) — monitoring pods
-  to ensure zero downtime for an automated border control system.
-- Built a workforce analytics dashboard on GCP (BigQuery + Data Studio) to analyse
-  consultant–project alignment and reduce turnover.
+- Developed an Ansible and Sonatype Nexus solution for deploying production-grade
+  Kubernetes clusters in air-gapped environments, using pre-packaged dependencies.
+- Automated simulated AWS environments with Terraform and CI/CD; reduced monthly
+  costs in the simulation by approximately 75%. Verified that a fresh cluster
+  could be brought up from the offline bundle in an isolated test.
+- Provided on-site production support during the rollout of a 4,000+ node
+  Kubernetes platform, monitoring pods during deployment.
+- Built a GCP feedback and analytics platform using BigQuery and Data Studio,
+  conducted usability testing and implemented backup and restore.
+- Automated weekly security reporting using AWS Security Hub, Lambda and SNS.
 
 ### Consultant, DevOps Engineer — PA Consulting
 
 *December 2019 – May 2021*
 
-- Built a real-time data ingest pipeline with AWS Kinesis feeding an S3 data lake;
-  implemented fine-grained access controls and exposed curated datasets to
-  downstream partners via API Gateway + Lambda.
-- Integrated the S3 data lake with SageMaker so AI/ML teams could run experiments on
-  gene therapy data, cutting projected analysis costs by 80%.
-- Created the Git repo and Terraform CI/CD pipelines provisioning and deploying into
-  isolated dev/test/prod environments.
+- Built a real-time data ingestion proof of concept for a cell and gene therapy
+  manufacturing platform using Kinesis, S3 and SageMaker. Demonstrated the workflow
+  to customer stakeholders, with projected analysis cost savings of 80%.
+- Implemented fine-grained data access for downstream partners using API Gateway
+  and Lambda, and Terraform CI/CD for repeatable deployment.
+- Architected and deployed a three-tier AWS content management platform for
+  Health Data Research UK using Craft CMS and Terraform. Led design workshops
+  and architecture reviews.
+- Supported a public-sector Kubernetes transformation with no disruption to
+  operations, and investigated issues across ten applications using ELK logs
+  while coordinating with internal and external stakeholders.
 
 ### Cloud Engineer, AWS re/Start — Amazon Web Services
 
 *July 2019 – October 2019 · London*
 
-Full-time cloud engineering training: hands-on work with Lambda, DynamoDB and API
-Gateway alongside project management and customer service. The capstone project was
+Full-time cloud engineering training programme: hands-on work with Lambda,
+DynamoDB and API Gateway alongside project management and customer service. The capstone project was
 a serverless website — www.roshbeed.com, the ancestor of this one — built on
 CodeBuild, CodeCommit and S3, with build time optimised to 30 seconds. Invited back
 after graduating as a guest speaker and mentor for new participants.
@@ -139,7 +176,9 @@ after graduating as a guest speaker and mentor for new participants.
   access to 4.6 TB of unstructured data (14M documents).
 - Replaced a manual Excel + PowerShell workflow with a Python pipeline that
   extracted, transformed and validated CSV data, cutting runtime from two days to
-  two hours (~£100k annual saving).
+  two hours (approximately £100k annually).
+- Configured, tested and deployed AWS service updates, and developed dashboards
+  to extend observability and monitoring across hundreds of services.
 
 ### Lead Software Engineer — Heka
 
@@ -160,9 +199,18 @@ Built a VR 360° video player with in-headset menu navigation.
 
 | | |
 |---|---|
-| **University of Plymouth** | BSc, Computer Science |
+| **University of Plymouth** | BSc, Computer Science (2016) |
 
-## Certifications
+## Certifications earned
+
+Twelve AWS certifications across architecture, DevOps, networking, security,
+machine learning, data engineering and development, alongside Google Cloud
+professional credentials and Kubernetes and Terraform certifications.
+
+**Selected Google Cloud professional certifications:** Cloud Architect, Data
+Engineer, Cloud DevOps Engineer and Cloud Security Engineer.
+
+**AWS credentials** (linked badges; refer to the issuer for current validity):
 
 ```{=html}
 <div class="badges">
