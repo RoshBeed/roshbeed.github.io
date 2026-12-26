@@ -7,7 +7,7 @@ project:
 
 website:
   title: "Rosh Beed"
-  description: "Machine learning and AI solutions engineer, London."
+  description: "Cloud architect and DevOps engineer focused on ML research infrastructure, London."
   site-url: https://roshbeed.com
   navbar:
     left:

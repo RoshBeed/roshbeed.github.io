@@ -1,6 +1,6 @@
 ---
 title: "Rosh Beed"
-subtitle: "Machine learning & AI solutions engineer — London"
+subtitle: "Cloud Architect & DevOps Engineer | ML research infrastructure — London"
 toc: false
 listing:
   id: recent-posts
@@ -11,18 +11,17 @@ listing:
   fields: [image, date, title, description]
 ---
 
-I work out what's actually possible for a customer, what's actually feasible, and
-then build the small proof of concept that shows them it works. That has taken me
-into a fairly awkward set of environments: Kubernetes deployed onto a submarine,
-air-gapped because there is no bandwidth underwater; a border control platform
-supported from a secure room during the rollout of a 4,000-node cluster; gene
-therapy pipelines demoed straight back to the customer.
+I design, deploy and maintain cloud infrastructure. My background spans cloud
+architecture, DevOps and software engineering, including multi-account AWS
+platforms, air-gapped Kubernetes, data pipelines and production troubleshooting.
 
-Lately that work is machine learning — a multi-agent platform for drug discovery,
-and fine-tuning Google's MedGemma to write radiology reports from breast scans it
-had never seen.
+Since 2025, I've been building a foundation in machine learning, from model
+architectures and training to evaluation and deployment. I'm interested in the
+intersection of research and infrastructure: helping researchers take their
+ideas from experiments to reliable, reproducible and efficient systems.
 
-SC cleared. 12 AWS certifications. Based in London.
+I've earned 12 AWS certifications, alongside Google Cloud, Kubernetes and
+Terraform qualifications. Based in London.
 
 [Read the CV](cv.qmd){.btn .btn-primary} [Book 15 minutes](https://cal.com/rosh-beed/15min){.btn .btn-outline-secondary}
 
