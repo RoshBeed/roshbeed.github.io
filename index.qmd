@@ -15,15 +15,26 @@ I design, deploy and maintain cloud infrastructure. My background spans cloud
 architecture, DevOps and software engineering, including multi-account AWS
 platforms, air-gapped Kubernetes, data pipelines and production troubleshooting.
 
-Since 2025, I've been building a foundation in machine learning, from model
-architectures and training to evaluation and deployment. I'm interested in the
-intersection of research and infrastructure: helping researchers take their
-ideas from experiments to reliable, reproducible and efficient systems.
+Since 2025, I've been building ML systems and studying the underlying mathematics
+and model architectures from first principles. My focus is the intersection of
+research and infrastructure: understanding what an experiment is trying to
+establish and building reliable, reproducible systems to train, evaluate and
+deploy models.
 
 I've earned 12 AWS certifications, alongside Google Cloud, Kubernetes and
 Terraform qualifications. Based in London.
 
 [Read the CV](cv.qmd){.btn .btn-primary} [Book 15 minutes](https://cal.com/rosh-beed/15min){.btn .btn-outline-secondary}
+
+## Selected research & engineering work
+
+- [Reproducible ML experimentation](https://roshbeed.com/posts/2026-07-27-early-vs-late-fusion/index.html): a 490-run architectural study of when early and late fusion matter, with controls and replication.
+- [ML systems portfolio](https://github.com/RoshBeed/ai-residency): nine ML systems, shared training and deployment tooling, experiment tracking, containerised services and Kubernetes.
+- [CLIP from first principles](https://roshbeed.com/posts/2026-12-19-clip/index.html): implemented contrastive alignment and evaluated it on held-out image-caption pairs, with an illustrated explanation of the mathematics.
+
+I co-organise an independent ML study group and regularly discuss research
+papers with other engineers, preparing worked examples and teaching the
+underlying concepts at the whiteboard.
 
 ## Recent writing
 

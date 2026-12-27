@@ -16,12 +16,11 @@ I've spent my career designing, deploying and maintaining systems in commercial
 and public-sector environments, from multi-account cloud platforms and air-gapped
 Kubernetes to secure data pipelines and production incident resolution.
 
-Since 2025, I've deliberately deepened my understanding of machine learning,
-implementing models, training pipelines and evaluation methods from the
-fundamentals. My aim is to work alongside researchers and ML engineers: understand
-the experiment and the model architecture, translate those requirements into
-reproducible infrastructure, and make the resulting systems reliable, testable
-and efficient.
+Since 2025, I've been implementing ML systems and studying model architectures,
+losses and evaluation from first principles. I bring both perspectives to
+research infrastructure: I can understand what an experiment is trying to
+establish, reason about the model and its bottlenecks, and build reproducible
+systems that help researchers run, evaluate and deploy it reliably.
 
 I bring years of practical infrastructure experience to that work. I know how
 to take an idea from a discussion to a working proof of concept, think through
@@ -52,10 +51,29 @@ alongside Google Cloud, Kubernetes and Terraform qualifications.
 
 *July 2025 – present*
 
-Independent ML engineering projects and ongoing technical study, including
-multi-agent systems, LLM applications, model architectures and reproducible
-experiments. I also write about ML fundamentals and organise a weekly study
-group focused on papers, mathematics and implementations.
+Independent ML engineering projects combining experimental design, model
+implementation, and the infrastructure needed to reproduce and serve the results.
+
+- **Reproducible ML experimentation.** Ran a 490-run study of early and late
+  fusion on Hacker News upvote prediction, varying the fusion point across
+  13 network shapes with ten random seeds per configuration. Used held-out
+  rank correlation, synthetic controls, independent replication and
+  missing-input robustness tests.
+  [Experiment and results](https://roshbeed.com/posts/2026-07-27-early-vs-late-fusion/index.html).
+- **ML systems engineering.** Built a portfolio of nine ML systems with
+  reusable training and serving components, Hugging Face checkpoints and
+  Weights & Biases tracking. Developed a resumable experiment grid with retries,
+  result verification and memory-pressure protection; packaged the systems for
+  Docker and Kubernetes with Helm.
+  [Portfolio and source](https://github.com/RoshBeed/ai-residency).
+- **Multimodal learning.** Implemented CLIP-style contrastive alignment in
+  PyTorch, training projections over frozen vision and text encoders and
+  evaluating retrieval on held-out images and captions.
+  [Implementation and walkthrough](https://roshbeed.com/posts/2026-12-19-clip/index.html).
+- **Research collaboration.** Co-organise an independent ML study group and
+  participate in research-paper discussions. Prepare and teach concepts from
+  first principles, using mathematical worked examples, whiteboard explanations
+  and small implementations.
 
 ### Machine Learning Engineer — BioX AI
 
@@ -82,9 +100,10 @@ Accepted into the ML Institute AI Residency — chosen from 800+ applicants for 
 fellowship fully funded by the UK government, focused on moving applied deep
 learning from research into production.
 
-- **Training infrastructure.** Designed ephemeral AWS Spot GPU workers with
-  Terraform and Docker Hub training images, Hugging Face checkpoints for recovery
-  and Weights & Biases for experiment tracking.
+- **Training infrastructure.** Used RunPod GPU VMs with scripted setup and local
+  Apple Silicon for training. Built and tested a Terraform module for ephemeral
+  AWS Spot GPU workers, with Docker training images; used Hugging Face
+  checkpoints and Weights & Biases for experiment tracking.
 - **RLHF with PPO.** End-to-end RLHF pipeline for summarisation: reward model
   training, PPO from scratch (token-level KL divergence, reward shaping, advantage
   estimation), and parameter-efficient fine-tuning with LoRA/adapters.
