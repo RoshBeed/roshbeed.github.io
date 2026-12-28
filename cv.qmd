@@ -35,9 +35,10 @@ alongside Google Cloud, Kubernetes and Terraform qualifications.
 - **Cloud architecture and platform engineering:** AWS, Google Cloud,
   multi-account landing zones, networking, IAM, Terraform, Kubernetes, Ansible,
   CI/CD and secure deployment.
-- **Reliability and production engineering:** operational troubleshooting,
-  observability, cost optimisation, deployment automation, isolation and
-  repeatable environments.
+- **Data infrastructure and reliability:** distributed storage (GlusterFS),
+  database cloning and migration proofs of concept (FSx for NetApp ONTAP),
+  streaming pipelines, BigQuery backup and restore, CloudWatch, ELK, production
+  troubleshooting and repeatable test environments.
 - **ML research and infrastructure:** GPU training environments, experiment
   tracking, model checkpoints, retrieval, fine-tuning, RLHF, multimodal learning,
   evaluation and agent orchestration. Hands-on project and residency experience.
@@ -74,6 +75,11 @@ implementation, and the infrastructure needed to reproduce and serve the results
   participate in research-paper discussions. Prepare and teach concepts from
   first principles, using mathematical worked examples, whiteboard explanations
   and small implementations.
+- **Developer tooling.** Co-built Dead Code Deleter, a third-place team project
+  at the Granola × v0 hackathon in November 2025. Authored the architecture
+  diagrams for runtime function-usage telemetry and a human-reviewed GitHub
+  pull-request workflow for flagging and removing unused code.
+  [Architecture and source](https://github.com/danny-hunt/dead-code-deleter/commit/468e005c8e587a87c8345828aaa4a5d5e59cabbc).
 
 ### Machine Learning Engineer — BioX AI
 
@@ -126,10 +132,13 @@ learning from research into production.
   an account vending machine for ephemeral developer environments, centralised
   logging and billing, and isolation that contained the blast radius of any one
   project.
-- Led 10+ AWS Well-Architected Reviews end to end, running multi-day workshops with
-  up to 12 stakeholders across security, operations, infrastructure and finance,
-  then translating findings into prioritised remediation plans that cut high-risk
-  issues by 45% — the threshold that unlocked AWS funding for the remediation work.
+- Led 10+ AWS Well-Architected Reviews end to end, running workshops with up to
+  12 stakeholders across security, operations, infrastructure and finance.
+  Translated findings into prioritised remediation plans and trained junior
+  consultants in conducting reviews.
+- Automated remediation report preparation using the AWS Well-Architected API,
+  and built a Python application using the OpenAI API to select high-risk
+  findings that aligned with customer priorities and discovery notes.
 - Migration specialist for 10+ AWS Optimisation and Licensing Assessments. Deployed
   data collection tooling across mixed on-premise estates (Hyper-V, vSphere,
   VMware), connecting at hypervisor or VM level over WMI, SNMP or T-SQL depending on
@@ -137,82 +146,89 @@ learning from research into production.
   to S3.
 - Analysed 30 days of collected workload data to produce rightsizing, licensing
   and migration-cost recommendations.
-- Built cross-account AWS Security Hub aggregation with filtered critical alerts and
-  Microsoft Teams integration.
+- Built cross-account and cross-region AWS Security Hub aggregation with filtered
+  critical alerts and Microsoft Teams integration.
 - Delivered a solution for zero-downtime Terraform and AWS provider version
-  upgrades.
-- Built a Python application using the OpenAI API to combine Well-Architected
-  Review findings with customer profiles and discovery notes, then used its
-  recommendations to write targeted remediation plans.
+  upgrades, and ran customer workshops on Terraform practices.
+- Built a database migration proof of concept from Amazon EBS to FSx for NetApp
+  ONTAP, evaluating FlexClone for rapid database cloning.
 
 ### Senior Consultant, Platform Engineer — Automation Logic
 
 *May 2021 – April 2022 · London*
 
-- Developed an Ansible and Sonatype Nexus solution for deploying production-grade
-  Kubernetes clusters in air-gapped environments, using pre-packaged dependencies.
-- Automated simulated AWS environments with Terraform and CI/CD; reduced monthly
-  costs in the simulation by approximately 75%. Verified that a fresh cluster
-  could be brought up from the offline bundle in an isolated test.
-- Provided on-site production support during the rollout of a 4,000+ node
-  Kubernetes platform, monitoring pods during deployment.
-- Built a GCP feedback and analytics platform using BigQuery and Data Studio,
-  conducted usability testing and implemented backup and restore.
-- Automated weekly security reporting using AWS Security Hub, Lambda and SNS.
+- Designed and deployed an air-gapped Kubernetes platform from scratch on
+  pre-provisioned VMs. Used Ansible and Sonatype Nexus to package dependencies,
+  initialise local repositories and automate cluster installation without
+  internet access.
+- Created simulated isolated AWS development environments with Terraform and
+  CI/CD to test deployment and recovery, then automated their provisioning and
+  deletion, reducing monthly cost in the simulation by approximately 75%.
+  Verified fresh cluster installation from the offline bundle.
+- Designed the disaster-recovery plan for a GCP feedback and analytics platform
+  using BigQuery and Data Studio, implemented daily backups and restore
+  functionality, and conducted usability testing.
+- Automated weekly administrator security reporting using AWS Security Hub custom
+  insights, Lambda and SNS.
 
 ### Consultant, DevOps Engineer — PA Consulting
 
 *December 2019 – May 2021*
 
-- Built a real-time data ingestion proof of concept for a cell and gene therapy
-  manufacturing platform using Kinesis, S3 and SageMaker. Demonstrated the workflow
-  to customer stakeholders, with projected analysis cost savings of 80%.
-- Implemented fine-grained data access for downstream partners using API Gateway
-  and Lambda, and Terraform CI/CD for repeatable deployment.
-- Architected and deployed a three-tier AWS content management platform for
-  Health Data Research UK using Craft CMS and Terraform. Led design workshops
-  and architecture reviews.
-- Supported a public-sector Kubernetes transformation with no disruption to
-  operations, and investigated issues across ten applications using ELK logs
-  while coordinating with internal and external stakeholders.
+- Architected and deployed a three-tier AWS content platform for Health Data
+  Research UK's Innovation Gateway, a research-data discovery portal, using
+  Craft CMS, EC2, Terraform and AWS CodePipeline. Led design workshops and
+  architecture reviews.
+- Set up and validated a real-time data platform proof of concept for a cell and
+  gene therapy manufacturing customer, with Kinesis ingestion, S3 data lake,
+  analytics and SageMaker integration. Ran dummy data through the platform before
+  handing it over to the customer.
+- Implemented permission-based data access for downstream partners using API
+  Gateway and Lambda, with infrastructure and CI/CD for repeatable deployment.
+- Provided escalated production support for Java application workloads running
+  on AWS EKS: diagnosed inter-pod event and data-flow issues using ELK logs,
+  traced deviations from expected workflows and coordinated fixes with engineers.
+- Organised an AWS GameDay, ran AWS and Terraform workshops and mentored
+  colleagues working towards cloud certifications.
 
 ### Cloud Engineer, AWS re/Start — Amazon Web Services
 
 *July 2019 – October 2019 · London*
 
-Full-time cloud engineering training programme: hands-on work with Lambda,
-DynamoDB and API Gateway alongside project management and customer service. The capstone project was
-a serverless website — www.roshbeed.com, the ancestor of this one — built on
-CodeBuild, CodeCommit and S3, with build time optimised to 30 seconds. Invited back
+Full-time cloud engineering training programme. Built a serverless Jekyll website
+on S3, CloudFront and Route 53 with a comments service using Lambda, DynamoDB
+and API Gateway and a CodePipeline/CodeCommit build pipeline. Optimised the build
+with a custom environment containing pre-packaged dependencies. Invited back
 after graduating as a guest speaker and mentor for new participants.
 
 ### Consultant, Software Engineer — Zaizi
 
 *August 2017 – February 2018 · London*
 
-- Built a geo-replicated distributed storage platform on AWS (EC2 + EBS +
-  GlusterFS), giving 3,600 active users scalable, fault-tolerant, cross-region
-  access to 4.6 TB of unstructured data (14M documents).
-- Replaced a manual Excel + PowerShell workflow with a Python pipeline that
-  extracted, transformed and validated CSV data, cutting runtime from two days to
-  two hours (approximately £100k annually).
-- Configured, tested and deployed AWS service updates, and developed dashboards
-  to extend observability and monitoring across hundreds of services.
+- Set up and tested geo-replicated GlusterFS storage on AWS for an Alfresco
+  enterprise content management platform, replacing legacy shared-drive storage.
+- Automated a recurring manual CSV data replication process with Python,
+  reducing runtime from two days to two hours (approximately £100k annually).
+- Used Ansible to build a golden EC2 AMI for repeatable Alfresco deployments.
+- Developed CloudWatch dashboards for internal and external services, and built
+  multi-user secrets management using GPG encryption and Git over SSH.
 
-### Lead Software Engineer — Heka
+### Lead Software Engineer — Heka (formerly GoSweat)
 
 *May 2017 – August 2017 · London*
 
-- Led a five-engineer team building a sports marketplace (Java microservices +
-  AngularJS).
-- Migrated legacy infrastructure from DigitalOcean to GCP App Engine, cutting build
-  time from six hours to ten minutes.
+- Led a five-engineer team building a sports marketplace with Java microservices,
+  REST APIs and an AngularJS frontend.
+- Migrated legacy infrastructure from DigitalOcean to GCP App Engine and
+  implemented CI/CD with Bitbucket Pipelines, cutting build time from six hours
+  to ten minutes.
 
 ### Software Developer — East City Films
 
 *February 2017 – April 2017 · London*
 
-Built a VR 360° video player with in-headset menu navigation.
+Built a VR 360° video player with A-Frame, HTML5 and JavaScript, including
+in-headset menu navigation.
 
 ## Education
 
@@ -226,8 +242,14 @@ Twelve AWS certifications across architecture, DevOps, networking, security,
 machine learning, data engineering and development, alongside Google Cloud
 professional credentials and Kubernetes and Terraform certifications.
 
-**Selected Google Cloud professional certifications:** Cloud Architect, Data
+**Selected Google Cloud professional certifications earned:** Cloud Architect, Data
 Engineer, Cloud DevOps Engineer and Cloud Security Engineer.
+
+**Previously earned Kubernetes and HashiCorp credentials:** CKA (Certified
+Kubernetes Administrator), CKAD (Certified Kubernetes Application Developer),
+CKS (Certified Kubernetes Security Specialist), KCNA (Kubernetes and Cloud Native
+Associate), Terraform, Vault and Consul. These are historical credentials, not a
+claim of current validity.
 
 **AWS credentials** (linked badges; refer to the issuer for current validity):
 
