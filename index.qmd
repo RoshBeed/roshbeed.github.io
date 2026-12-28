@@ -12,8 +12,11 @@ listing:
 ---
 
 I design, deploy and maintain cloud infrastructure. My background spans cloud
-architecture, DevOps and software engineering, including multi-account AWS
-platforms, air-gapped Kubernetes, data pipelines and production troubleshooting.
+architecture, DevOps and software engineering, including secure multi-account AWS
+platforms, offline Kubernetes deployments, distributed storage, data pipelines
+and production troubleshooting on EKS. I've built infrastructure for regulated
+and research-facing environments, including a health research data-discovery
+portal and a biotechnology data-platform proof of concept.
 
 Since 2025, I've been building ML systems and studying the underlying mathematics
 and model architectures from first principles. My focus is the intersection of
@@ -31,6 +34,7 @@ Terraform qualifications. Based in London.
 - [Reproducible ML experimentation](https://roshbeed.com/posts/2026-07-27-early-vs-late-fusion/index.html): a 490-run architectural study of when early and late fusion matter, with controls and replication.
 - [ML systems portfolio](https://github.com/RoshBeed/ai-residency): nine ML systems, shared training and deployment tooling, experiment tracking, containerised services and Kubernetes.
 - [CLIP from first principles](https://roshbeed.com/posts/2026-12-19-clip/index.html): implemented contrastive alignment and evaluated it on held-out image-caption pairs, with an illustrated explanation of the mathematics.
+- [Dead Code Deleter](https://github.com/danny-hunt/dead-code-deleter/commit/468e005c8e587a87c8345828aaa4a5d5e59cabbc): co-built a developer tooling prototype that uses runtime telemetry to propose human-reviewed code-removal pull requests; third place at Granola × v0.
 
 I co-organise an independent ML study group and regularly discuss research
 papers with other engineers, preparing worked examples and teaching the
